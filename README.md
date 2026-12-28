@@ -7,6 +7,9 @@
           |_|               |_|
 ```
 
+# Archived!
+I originally made this project using the openthread border router example codebase from Espressif to work with my Waveshare board. Archiving this repo in favor of [t3hk0d3's esp32-p4-otbr](https://github.com/t3hk0d3/esp32-p4-otbr) which sees much more love and is more feature-rich!
+
 # OpenThread Border Router for Waveshare ESP32-P4-WIFI6-POE-ETH
 
 Instructions for configuring and compiling esp-idf and esp-thread-br for a [Waveshare ESP32-P4-WIFI6-POE-ETH](https://www.waveshare.com/esp32-p4-wifi6-poe-eth.htm). The board will be connected to the LAN via ethernet and acts as a router between the LAN and devices on the Thread radio network.
